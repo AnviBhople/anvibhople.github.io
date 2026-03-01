@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/anvibhople.github.io/static/css/main.0c758b68.css",
+    "main.js": "/anvibhople.github.io/static/js/main.6ca024be.js",
+    "static/js/453.1407b060.chunk.js": "/anvibhople.github.io/static/js/453.1407b060.chunk.js",
+    "static/media/background1.jpg": "/anvibhople.github.io/static/media/background1.1f0ed79e90fd0a513fff.jpg",
+    "index.html": "/anvibhople.github.io/index.html",
+    "main.0c758b68.css.map": "/anvibhople.github.io/static/css/main.0c758b68.css.map",
+    "main.6ca024be.js.map": "/anvibhople.github.io/static/js/main.6ca024be.js.map",
+    "453.1407b060.chunk.js.map": "/anvibhople.github.io/static/js/453.1407b060.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0c758b68.css",
+    "static/js/main.6ca024be.js"
+  ]
+}
